@@ -1,0 +1,7 @@
+uploads
+server
+.git
+.gitignore
+Dockerfile
+.env
+.env.example
